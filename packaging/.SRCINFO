@@ -1,0 +1,13 @@
+pkgbase = keystick
+	pkgdesc = Analog keys of the Keychron K10 HE as a virtual Xbox controller
+	pkgver = 0.1.1
+	pkgrel = 1
+	url = https://github.com/comus3/keystick
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = git
+	depends = jansson
+	source = git+https://github.com/comus3/keystick.git#tag=v0.1.1
+	sha256sums = SKIP
+
+pkgname = keystick

@@ -1,0 +1,24 @@
+# Maintainer: comus3 <120224883+comus3@users.noreply.github.com>
+pkgname=keystick
+pkgver=0.1.1
+pkgrel=1
+pkgdesc="Analog keys of the Keychron K10 HE as a virtual Xbox controller"
+arch=('x86_64')
+url="https://github.com/comus3/keystick"
+license=('GPL-3.0-or-later')
+depends=('jansson')
+makedepends=('git')
+source=("git+https://github.com/comus3/keystick.git#tag=v$pkgver")
+sha256sums=('SKIP')
+
+build() {
+  make -C "$pkgname" BUILD="$srcdir/build"
+}
+
+check() {
+  make -C "$pkgname" BUILD="$srcdir/build" check
+}
+
+package() {
+  make -C "$pkgname" BUILD="$srcdir/build" PREFIX=/usr DESTDIR="$pkgdir" install
+}

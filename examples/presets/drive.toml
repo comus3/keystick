@@ -1,0 +1,29 @@
+# Racing games: A/D steer, W throttle, S brake, all analog. The four keys stop typing while this is on.
+name = "Driving"
+
+[analog]
+a = "lx-"
+d = "lx+"
+w = "rt"
+s = "lt"
+
+[buttons]              # the rest of a pad, on keys that keep working as keys too
+a = "enter"
+b = "backspace"
+x = "q"
+y = "e"
+lb = "lshift"
+rb = "space"
+start = "esc"
+back = "tab"
+up = "up"
+down = "down"
+left = "left"
+right = "right"
+
+[shape]
+deadzone = 0.04
+full_at = 0.92
+
+[shape.lx]
+gamma = 1.3            # finer steering near the centre

@@ -1,0 +1,39 @@
+[analog]
+a = "lx-"
+d = "lx+"
+w = "ly-"
+s = "ly+"
+j = "rx-"
+l = "rx+"
+i = "ry-"
+k = "ry+"
+q = "lt"
+e = "rt"
+[buttons]
+a = "space"
+b = "lshift"
+x = "f1"
+y = "kp5"
+lb = "tab"
+rb = "enter"
+back = "esc"
+start = "f12"
+guide = "home"
+l3 = "z"
+r3 = "x"
+up = "up"
+down = "down"
+left = "left"
+right = "right"
+[shape]
+deadzone = 0.07
+full_at = 0.85
+gamma = 0.6
+[shape.lx]
+gamma = 1.7
+[shape.rt]
+deadzone = 0.0
+full_at = 1.0
+gamma = 2.5
+[steer]
+slew = 3.5

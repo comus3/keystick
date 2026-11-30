@@ -1,0 +1,13 @@
+# ~/.config/systemd/user/keystick.service
+[Unit]
+Description=keystick: analog keys of the Keychron K10 HE as a virtual controller
+After=graphical-session-pre.target
+
+[Service]
+ExecStart=/usr/bin/keystick run
+# Environment=KEYSTICK_EVENT_SOCKET=%t/my-launcher.sock
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=default.target

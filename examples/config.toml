@@ -1,0 +1,6 @@
+# ~/.config/keystick/config.toml
+# game key -> preset switched on while that game runs. The keys are whatever your launcher
+# announces on the event socket ($KEYSTICK_EVENT_SOCKET, see the README); without one, switch
+# presets by hand: keystick on drive / keystick off.
+[games]
+"steam:12345" = "drive"

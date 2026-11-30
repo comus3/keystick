@@ -1,0 +1,8 @@
+# WASD as an analog left stick (walk slowly / run by how far you press).
+name = "WASD stick"
+
+[analog]
+a = "lx-"
+d = "lx+"
+w = "ly-"
+s = "ly+"
