@@ -14,8 +14,8 @@ accelerate with A / D / S / W, as far down as you mean it.
     keystick doctor            read-only check of board, uinput, presets
     keystick run               the daemon (idle, with nothing open, until a preset is on)
 
-One C program, no runtime besides libc and jansson. Personal tooling published as it is: patches
-are welcome, there is no support promise.
+One C program, no runtime besides libc and jansson. I use it every day and keep it
+maintained. No guarantees, patches welcome.
 
 ## What it does to the keyboard (and what it never does)
 
