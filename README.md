@@ -120,4 +120,6 @@ is a new JSON file and two constants in `src/hidlink.h`.
 
 ## License
 
+Copyright (C) 2026 Côme Plantin-Carrenard
+
 GPL-3.0-or-later. See LICENSE.
